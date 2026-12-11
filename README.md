@@ -6,8 +6,6 @@ A modern, fast, and convenient vocabulary training application designed for Engl
 
 ## 📱 iPhone / iOS (iSH) Quick Start
 
-To run DictCreator directly on your **iPhone 16 Pro** using the **iSH** app:
-
 ### 1. Install prerequisites in iSH:
 ```bash
 apk update
